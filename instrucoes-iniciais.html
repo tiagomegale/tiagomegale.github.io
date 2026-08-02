@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instruções para criação dos Ursinhos da Humanidade — Instruções Iniciais</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header-banner">
+    <div class="header-content">
+      <img src="images/logo-cruz-vermelha.png" alt="Cruz Vermelha Brasileira Afiliada Minas Gerais" class="header-logo">
+      <div class="header-text">
+        <h1>Instruções para criação dos Ursinhos da Humanidade</h1>
+        <p>Manual oficial de confecção e diretrizes de segurança - Cruz Vermelha Brasileira Afiliada Minas Gerais</p>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav-bar">
+    <div class="nav-container">
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-label="Menu de Navegação">
+        <span class="toggle-text">Menu de Navegação</span>
+        <span class="toggle-icon">▼</span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link">🏠 Início</a>
+        <a href="instrucoes-iniciais.html" class="nav-link active">📋 Instruções Iniciais</a>
+        <a href="receita-croche.html" class="nav-link">🧶 Receita de Crochê</a>
+        <a href="receita-trico.html" class="nav-link">🥢 Receita de Tricô</a>
+        <a href="costura-e-fisionomia.html" class="nav-link">🪡 Costura e Fisionomia</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="main-container">
+
+    <!-- Regras Rígidas de Segurança e Materiais -->
+    <section class="card">
+      <h2>⚠️ Diretrizes Obrigatórias de Segurança e Qualidade</h2>
+      <p>Como os ursinhos são entregues a bebês e crianças em momentos de extrema vulnerabilidade, <strong>todas as diretrizes abaixo devem ser seguidas sem exceções:</strong></p>
+
+      <div class="callout callout-danger">
+        <div class="callout-title">🚫 PROIBIDO — Riscos de Asfixia e Acidentes</div>
+        <ul>
+          <li><strong>PROIBIDO usar olhos de plástico, botões, missangas ou trava de segurança.</strong> Eles podem se soltar e causar asfixia.</li>
+          <li><strong>PROIBIDO usar fitas soltas, laços ou ornamentos no pescoço</strong> que possam ser puxados.</li>
+          <li><strong>PROIBIDO deixar alfinetes ou agulhas esquecidas</strong> no interior do ursinho. Utilize no máximo 1 agulha por vez e contagem rigorosa.</li>
+          <li><strong>PROIBIDO usar enchimentos inadequados:</strong> Nunca utilize isopor (bolinhas de puf), grãos (milho, feijão), pedaços de pano, espuma de colchão ou meias velhas.</li>
+        </ul>
+      </div>
+
+      <div class="callout callout-success">
+        <div class="callout-title">✅ PERMITIDO E RECOMENDADO</div>
+        <ul>
+          <li><strong>Fios ou Linhas de Lã ou Acrílico Médio (375 a 400 Tex / 8ply / DK):</strong> Fio limpo, macio, antialérgico e em cores vivas e alegres.</li>
+          <li><strong>Agulhas Recomendadas:</strong> 3,0 mm ou 3,25 mm para tricô; 3,0 mm para crochê (para garantir uma trama bem fechada que não deixe o enchimento escapar).</li>
+          <li><strong>Enchimento Aprovado:</strong> Manta de fibra sintética siliconada 100% poliéster (Dacron), limpa e desfiada antes do uso.</li>
+          <li><strong>Fisionomia Bordada:</strong> Olhos, nariz e boca devem ser bordados <em>exclusivamente com fio preto</em> em pontos curtos (máximo 2 carreiras de extensão).</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Processo de Triagem e Etiquetagem -->
+    <section class="card">
+      <h2>🏷️ Inspeção de Qualidade e Etiqueta Oficial</h2>
+      
+      <div class="img-row">
+        <div class="img-col">
+          <p>Antes de ser doado a uma criança, cada Ursinho da Humanidade passa por uma triagem rigorosa realizada pela equipe da Cruz Vermelha:</p>
+          <ol>
+            <li><strong>Verificação de Costuras:</strong> Confere se as costuras estão firmes e se não há pontas soltas de fio que a criança possa puxar.</li>
+            <li><strong>Teste de Enchimento:</strong> O ursinho deve ficar firme a ponto de se manter "em pé" ao ser segurado pelas pernas, mas macio ao toque.</li>
+            <li><strong>Etiquetagem Oficial:</strong> Cada ursinho aprovado recebe a etiqueta oficial de identificação da Cruz Vermelha costurada no corpo.</li>
+          </ol>
+        </div>
+        <div class="img-col" style="text-align: center;">
+          <figure>
+            <img src="images/children-holding-trauma-teddy.png" alt="Crianças com Ursinhos da Humanidade e etiqueta oficial" class="img-responsive img-card">
+            <figcaption>Crianças acolhidas pelos Ursinhos da Humanidade da Cruz Vermelha, com a etiqueta oficial de certificação e controle de qualidade.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Ursinhos da Humanidade — Cruz Vermelha Brasileira Afiliada Minas Gerais</p>
+    <p>Inspirado no programa Trauma Teddy® da Cruz Vermelha Australiana.</p>
+  </footer>
+
+  <script>
+    document.getElementById('navToggle')?.addEventListener('click', function() {
+      const links = document.getElementById('navLinks');
+      const expanded = this.getAttribute('aria-expanded') === 'true';
+      this.setAttribute('aria-expanded', !expanded);
+      links.classList.toggle('is-open');
+      this.querySelector('.toggle-icon').textContent = expanded ? '▼' : '▲';
+    });
+  </script>
+</body>
+</html>
